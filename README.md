@@ -9,6 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/touaoula-mohamed-amine-7633a9273)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aminetouaoula)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:touaoulamohamedamine01@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://aminetouaoula.github.io/)
 
 </div>
 
@@ -29,16 +30,14 @@ I work at the intersection of performance engineering and embedded systems. My b
 ## ◈ Featured projects
 
 ### ⚡ ProofLab
-Rust-based tooling for performance measurement.
+A Rust CLI that measures cycles, instructions, cache and branch misses, and peak RSS, with Python bindings through PyO3.
 - **Stack:** Rust, PyO3
-- **Focus:** [one line on what it measures or does]
-- **Repo:** [https://github.com/aminetouaoula/prooflab](https://github.com/aminetouaoula/perflab)
+- **Repo:** [github.com/aminetouaoula/perflab](https://github.com/aminetouaoula/perflab)
 
 ### 🧪 CacheLab
-Current work, focused on cache behavior and low-level performance in C++.
+Current work on cache behavior and low-level performance in C++.
 - **Stack:** C++
-- **Focus:** [one line on the current goal]
-- **Repo:** [https://github.com/aminetouaoula/cachelab](https://github.com/aminetouaoula/cachelab)
+- **Repo:** [github.com/aminetouaoula/cachelab](https://github.com/aminetouaoula/cachelab)
 
 ---
 
@@ -53,6 +52,7 @@ Current work, focused on cache behavior and low-level performance in C++.
 
 ## ◈ Education & learning
 
+- 🎓 **Bachelor's in Computer Science**, Abdelhamid Ibn Badis University (in progress)
 - 🎓 **Computer Architecture & Analysis**, Princeton University (in progress)
 - 🛰️ **Real-Time Operating Systems**, University of Colorado Boulder (next)
 
@@ -64,15 +64,13 @@ Current work, focused on cache behavior and low-level performance in C++.
 - 🔍 **Benchmarking:** Google Benchmark, hyperfine
 - 🧭 **Debugging and disassembly:** GDB, objdump
 
-*Add or remove tools here as you progress.*
-
 ---
 
 ## ◈ Let's connect
 
 Open to performance engineering and embedded systems roles, and to conversations about low-level software.
 
-[LinkedIn](https://www.linkedin.com/in/touaoula-mohamed-amine-7633a9273) · [GitHub](https://github.com/aminetouaoula) · [Email](mailto:touaoulamohamedamine01@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/touaoula-mohamed-amine-7633a9273) · [GitHub](https://github.com/aminetouaoula) · [Email](mailto:touaoulamohamedamine01@gmail.com) · [Portfolio](https://aminetouaoula.github.io/)
 
 ---
 
