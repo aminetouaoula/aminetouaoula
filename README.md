@@ -32,7 +32,7 @@ I work at the intersection of performance engineering and embedded systems. My b
 Rust-based tooling for performance measurement.
 - **Stack:** Rust, PyO3
 - **Focus:** [one line on what it measures or does]
-- **Repo:** [https://github.com/aminetouaoula/prooflab](https://github.com/aminetouaoula/prooflab)
+- **Repo:** [https://github.com/aminetouaoula/prooflab](https://github.com/aminetouaoula/perflab)
 
 ### 🧪 CacheLab
 Current work, focused on cache behavior and low-level performance in C++.
