@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/touaoula-mohamed-amine-7633a9273)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aminetouaoula)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:touaoulamohamedamine01@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://aminetouaoula.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aminetouaoula.github.io/)
 
 </div>
 
@@ -30,7 +30,7 @@ I work at the intersection of performance engineering and embedded systems. My b
 ## ◈ Featured projects
 
 ### ⚡ ProofLab
-A Rust CLI that measures cycles, instructions, cache and branch misses, and peak RSS, with Python bindings through PyO3.
+A Rust CLI and library that measures cycles, instructions, cache and branch misses, and peak RSS. Python bindings are available through PyO3.
 - **Stack:** Rust, PyO3
 - **Repo:** [github.com/aminetouaoula/perflab](https://github.com/aminetouaoula/perflab)
 
@@ -43,10 +43,10 @@ Current work on cache behavior and low-level performance in C++.
 
 ## ◈ Tech stack
 
-**Systems:** C · C++ · Rust · Assembly
-**Scripting:** Python · JavaScript · TypeScript
-**Web:** React · Nest.js
-**Tools:** Linux · Git · VS Code · GitHub
+- **Systems:** C · C++ · Rust · Assembly
+- **Scripting:** Python · JavaScript · TypeScript
+- **Web:** React · Nest.js
+- **Tools:** Linux · Git · VS Code · GitHub
 
 ---
 
