@@ -29,7 +29,7 @@ I work at the intersection of performance engineering and embedded systems. My b
 
 ## ◈ Featured projects
 
-### ⚡ ProofLab
+### ⚡ PerffLab
 A Rust CLI and library that measures cycles, instructions, cache and branch misses, and peak RSS. Python bindings are available through PyO3.
 - **Stack:** Rust, PyO3
 - **Repo:** [github.com/aminetouaoula/perflab](https://github.com/aminetouaoula/perflab)
